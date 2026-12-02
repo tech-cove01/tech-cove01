@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 和夕阳并肩走，和往事挥着手。  —— 《山风山风等等我》</p>
+<p style="font-size:26px">💡 孩子们玩耍，双脚全是沙。  —— 《纸飞机》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796139556)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796139556)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796246002)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796246002)
 
 </div>
 <!-- STATS_END -->
