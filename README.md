@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 实变函数学十遍，泛函学完心泛寒。  —— 《数学系名言》</p>
+<p style="font-size:26px">💡 Superstar again baby.  —— 《Amnesia》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796454972)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796454972)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796540570)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796540570)
 
 </div>
 <!-- STATS_END -->
