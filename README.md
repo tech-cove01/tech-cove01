@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 Superstar again baby.  —— 《Amnesia》</p>
+<p style="font-size:26px">💡 十里佳酿千里醉，九尺暖阳半寸寒。  —— 《原创》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796540570)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796540570)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796629194)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796629194)
 
 </div>
 <!-- STATS_END -->
