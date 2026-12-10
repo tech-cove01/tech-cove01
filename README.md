@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 我不过想亲手触摸，弯过腰的每一刻。  —— 《无名的人》</p>
+<p style="font-size:26px">💡 我们的情人，不过是随便借个名字，用幻想吹出来的肥皂泡。  —— 《大鼻子情圣》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796813681)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796813681)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1796911655)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1796911655)
 
 </div>
 <!-- STATS_END -->
