@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 一个神明说谎，我要如何是好。  —— 《看四季形态在深海沉溺》</p>
+<p style="font-size:26px">💡 在不同的遭遇里我发现你的瞬间，有种不可言说的温柔直觉。  —— 《保留》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797000177)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797000177)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797085898)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797085898)
 
 </div>
 <!-- STATS_END -->
