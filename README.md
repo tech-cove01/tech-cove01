@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 虽有遗憾，绝不后悔。  —— 《古剑奇谭》</p>
+<p style="font-size:26px">💡 或许此刻需要“推力”来成长。  —— 《小世》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797420973)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797420973)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797485460)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797485460)
 
 </div>
 <!-- STATS_END -->
