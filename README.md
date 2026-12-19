@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 十年生死两茫茫，五年生死一茫茫。  —— 《网络》</p>
+<p style="font-size:26px">💡 自我并非生命意义的全部，每一次行动都是对自我与世界的塑造。  —— 《原神》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797569775)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797569775)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797655738)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797655738)
 
 </div>
 <!-- STATS_END -->
