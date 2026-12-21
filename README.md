@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 人生于我，一场豪赌而已。  —— 《赡养人类》</p>
+<p style="font-size:26px">💡 我想任性要一回自由。  —— 《山风山风等等我》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797741503)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797741503)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797829525)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797829525)
 
 </div>
 <!-- STATS_END -->
