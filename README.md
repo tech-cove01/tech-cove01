@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 一条君，我喜欢你，从很久很久以前，一直一直都喜欢你。  —— 《伪恋》</p>
+<p style="font-size:26px">💡 不要总想着谁会带你逃跑，大家都有自己的沼泽。  —— 《蛋仔派对》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1797920609)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1797920609)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798004557)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798004557)
 
 </div>
 <!-- STATS_END -->
