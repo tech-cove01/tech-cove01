@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 嘤其鸣兮，求其友声。友声可远在千里之外，可远在数十百年之后。  —— 《我们仨》</p>
+<p style="font-size:26px">💡 李白如今已仙去，月在青天几圆缺？  —— 《把酒对月歌》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798176972)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798176972)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798263067)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798263067)
 
 </div>
 <!-- STATS_END -->
