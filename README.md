@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 不要伤害自己，别人总会这样做。  —— 《天国王朝》</p>
+<p style="font-size:26px">💡 买了三台了，质量非常好，与卖家描述一致，孩子们都特别喜欢吃。  —— 《幽默网友》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798610015)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798610015)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798696513)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798696513)
 
 </div>
 <!-- STATS_END -->
