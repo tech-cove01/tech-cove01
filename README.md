@@ -20,7 +20,7 @@
 <!-- QUOTE_START -->
 
 <div align="center">
-<p style="font-size:26px">💡 挟锐万松斜倚，扬威千仞崩倾。  —— 《风入松·观百丈飞瀑》</p>
+<p style="font-size:26px">💡 有三秋桂子，十里荷花。  —— 《望海潮·东南形胜》</p>
 </div>
 
 <!-- QUOTE_END -->
@@ -57,8 +57,8 @@
 <div align="center">
 
 ### 📈 活跃图
-![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798784485)
-![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798784485)
+![](https://github-readme-activity-graph.vercel.app/graph?username=tech-cove01&theme=react-dark&bg_color=0d1117&hide_border=true&t=1798868734)
+![](https://streak-stats.demolab.com/?user=tech-cove01&theme=ocean_dark&t=1798868734)
 
 </div>
 <!-- STATS_END -->
